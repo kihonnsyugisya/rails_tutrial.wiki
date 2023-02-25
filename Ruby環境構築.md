@@ -1,3 +1,6 @@
+whichコマンドを活用すること
+パスが正しく通ってるか確認できる
+
 # rubyのインストール
 brew install rbenv ruby -build  
 
