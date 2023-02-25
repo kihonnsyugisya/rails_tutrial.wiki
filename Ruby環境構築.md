@@ -17,3 +17,5 @@ rbenv install 3.2.1
   
 rbenv global 3.2.1  
 
+Railsはbundleをインストールしてそれを経由してプロジェクトごとで管理する
+
